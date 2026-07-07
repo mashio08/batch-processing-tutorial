@@ -1,0 +1,19 @@
+spring:
+  main:
+    allow-bean-definition-overriding: true
+  datasource:
+    url: jdbc:mysql://localhost:3306/batch_tutorial_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Tokyo
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  batch:
+    job:
+      enabled: true
+    jdbc:
+      initialize-schema: always
+
+logging:
+  level:
+    com.codeberry.tutorial: DEBUG
+    org.springframework.jdbc.core: INFO
+    org.springframework.batch: INFO
